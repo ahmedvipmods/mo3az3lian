@@ -1,0 +1,1448 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<!-- ===== Open Graph: التحكم في معاينة الرابط عند المشاركة ===== -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="معاذ عليان | باحث في مقارنة الأديان ومحاور وإعلامي">
+<meta property="og:description" content="باحث وكاتب وإعلامي مصري، متخصص في الحوار الإسلامي المسيحي والرد على الشبهات. تعرف على أعماله ومؤلفاته.">
+<meta property="og:url" content="https://mo3az3lian.github.io/bio/">
+<meta property="og:image" content="https://i.ibb.co/4wrvTD1b/mo3az-meta.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="معاذ عليان">
+<meta property="og:locale" content="ar_AR">
+
+<!-- ===== Twitter Card: لضمان عرض بطاقة كبيرة على X ===== -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="معاذ عليان | باحث في مقارنة الأديان ومحاور وإعلامي">
+<meta name="twitter:description" content="باحث وكاتب وإعلامي مصري، متخصص في الحوار الإسلامي المسيحي والرد على الشبهات.">
+<meta name="twitter:image" content="https://i.ibb.co/4wrvTD1b/mo3az-meta.png">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>معاذ عليان | mo3az3lian</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-primary: #0a0e1a;
+  --bg-secondary: #111827;
+  --bg-card: rgba(17, 24, 39, 0.7);
+  /* برتقالي غامق بدلاً من الأصفر */
+  --accent: #d97706;
+  --accent-light: #f59e0b;
+  --accent-glow: rgba(217, 119, 6, 0.4);
+  --text-primary: #f3f4f6;
+  --text-secondary: #b8bcc5;
+  --border: rgba(217, 119, 6, 0.28);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 20px; }
+
+body {
+  font-family: 'Cairo', sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.95;
+  overflow-x: hidden;
+  position: relative;
+  font-weight: 500;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(217, 119, 6, 0.09) 0%, transparent 40%),
+    radial-gradient(circle at 80% 80%, rgba(217, 119, 6, 0.07) 0%, transparent 40%),
+    radial-gradient(circle at 50% 50%, rgba(17, 24, 39, 0.5) 0%, transparent 70%);
+  z-index: -2;
+  animation: bgPulse 12s ease-in-out infinite;
+}
+
+@keyframes bgPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+.stars {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.star {
+  position: absolute;
+  background: var(--accent-light);
+  border-radius: 50%;
+  opacity: 0;
+  animation: twinkle 3s ease-in-out infinite;
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0; transform: scale(0.5); }
+  50% { opacity: 0.8; transform: scale(1); }
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ===== قسم البطل ===== */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  padding: 60px 20px;
+}
+
+.hero-avatar {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 3px solid var(--accent);
+  box-shadow: 0 0 50px var(--accent-glow), 0 0 100px rgba(217, 119, 6, 0.18);
+  overflow: hidden;
+  margin-bottom: 28px;
+  animation: fadeInUp 1s ease both, float 4s ease-in-out infinite;
+  position: relative;
+}
+
+.hero-avatar::before {
+  content: '';
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  border-top-color: var(--accent-light);
+  border-right-color: var(--accent);
+  animation: spinRing 3s linear infinite;
+  z-index: 2;
+  pointer-events: none;
+}
+
+@keyframes spinRing {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.hero-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-badge {
+  display: inline-block;
+  padding: 9px 26px;
+  border: 1.5px solid var(--border);
+  border-radius: 50px;
+  font-size: 0.9rem;
+  color: var(--accent-light);
+  letter-spacing: 2px;
+  margin-bottom: 28px;
+  background: rgba(217, 119, 6, 0.08);
+  backdrop-filter: blur(10px);
+  font-weight: 700;
+  animation: fadeInDown 1s ease;
+}
+
+.hero-title {
+  font-family: 'Amiri', serif;
+  font-size: clamp(2.6rem, 8vw, 5.2rem);
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 16px;
+  letter-spacing: 3px;
+  text-shadow: 0 0 60px var(--accent-glow);
+  animation: fadeInUp 1s ease 0.2s both;
+}
+
+.hero-subtitle {
+  font-size: clamp(1.15rem, 3vw, 1.55rem);
+  color: var(--text-primary);
+  font-weight: 700;
+  margin-bottom: 12px;
+  animation: fadeInUp 1s ease 0.4s both;
+}
+
+.hero-desc {
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  max-width: 600px;
+  margin: 0 auto 40px;
+  font-weight: 500;
+  animation: fadeInUp 1s ease 0.6s both;
+}
+
+/* ===== أزرار التنقل السريع ===== */
+.quick-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 24px;
+  animation: fadeInUp 1s ease 0.8s both;
+}
+
+.quick-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 24px;
+  background: rgba(217, 119, 6, 0.1);
+  border: 1.5px solid var(--border);
+  border-radius: 50px;
+  color: var(--accent-light);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 700;
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  backdrop-filter: blur(10px);
+}
+
+.quick-btn svg { width: 17px; height: 17px; }
+
+.quick-btn:hover {
+  background: linear-gradient(135deg, var(--accent), var(--accent-light));
+  color: #0a0e1a;
+  border-color: var(--accent);
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 10px 30px var(--accent-glow);
+}
+
+.hero-btn {
+  display: inline-block;
+  padding: 14px 40px;
+  background: linear-gradient(135deg, var(--accent), var(--accent-light));
+  color: #0a0e1a;
+  text-decoration: none;
+  font-weight: 800;
+  border-radius: 50px;
+  transition: all 0.4s ease;
+  box-shadow: 0 0 30px var(--accent-glow);
+  animation: fadeInUp 1s ease 1s both;
+}
+
+.hero-btn:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 10px 50px var(--accent-glow);
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: var(--accent);
+  font-size: 1.5rem;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(10px); }
+}
+
+/* ===== الأقسام ===== */
+section {
+  padding: 90px 0;
+  position: relative;
+}
+
+.section-title {
+  font-family: 'Amiri', serif;
+  font-size: clamp(1.9rem, 5vw, 2.6rem);
+  font-weight: 700;
+  color: var(--accent);
+  text-align: center;
+  margin-bottom: 16px;
+  position: relative;
+  display: block;
+}
+
+.section-title::after {
+  content: '';
+  display: block;
+  width: 90px;
+  height: 4px;
+  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+  margin: 16px auto 0;
+  border-radius: 3px;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: var(--text-secondary);
+  margin-bottom: 50px;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* بطاقة النبذة */
+.bio-card {
+  background: var(--bg-card);
+  border: 1.5px solid var(--border);
+  border-radius: 24px;
+  padding: 40px;
+  backdrop-filter: blur(20px);
+  position: relative;
+  overflow: hidden;
+  transition: all 0.5s ease;
+}
+
+.bio-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 4px;
+  background: linear-gradient(90deg, var(--accent), transparent, var(--accent));
+  animation: shimmer 3s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+
+.bio-card:hover {
+  border-color: var(--accent);
+  box-shadow: 0 20px 60px rgba(217, 119, 6, 0.2);
+  transform: translateY(-5px);
+}
+
+.bio-card h3 {
+  color: var(--accent-light);
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.bio-card p {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  line-height: 2.3;
+  text-align: justify;
+  font-weight: 500;
+}
+
+/* شبكة الأعمال */
+.works-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.work-card {
+  background: var(--bg-card);
+  border: 1.5px solid var(--border);
+  border-radius: 20px;
+  padding: 32px;
+  backdrop-filter: blur(20px);
+  transition: all 0.5s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.work-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0; right: 0;
+  width: 100px; height: 100px;
+  background: radial-gradient(circle, var(--accent-glow), transparent);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.work-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--accent);
+  box-shadow: 0 20px 50px rgba(217, 119, 6, 0.2);
+}
+
+.work-card:hover::after { opacity: 1; }
+
+.work-icon {
+  font-size: 2rem;
+  margin-bottom: 16px;
+  display: inline-block;
+  filter: drop-shadow(0 0 10px var(--accent-glow));
+}
+
+.work-card h4 {
+  color: var(--accent-light);
+  font-size: 1.2rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.work-card p {
+  color: var(--text-secondary);
+  font-size: 0.98rem;
+  line-height: 2.1;
+  font-weight: 500;
+}
+
+/* المؤلفات */
+.books-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  margin-top: 40px;
+}
+
+.book-item {
+  background: var(--bg-card);
+  border: 1.5px solid var(--border);
+  border-radius: 14px;
+  padding: 20px 24px;
+  backdrop-filter: blur(20px);
+  transition: all 0.4s ease;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  position: relative;
+  overflow: hidden;
+}
+
+.book-item::before {
+  content: '📚';
+  font-size: 1.35rem;
+  filter: drop-shadow(0 0 8px var(--accent-glow));
+  flex-shrink: 0;
+}
+
+.book-item:hover {
+  transform: translateX(-8px);
+  border-color: var(--accent);
+  background: rgba(217, 119, 6, 0.1);
+  box-shadow: 0 10px 30px rgba(217, 119, 6, 0.12);
+}
+
+.book-item span {
+  color: var(--text-primary);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.7;
+}
+
+/* خلاصة */
+.summary-box {
+  background: linear-gradient(135deg, rgba(217, 119, 6, 0.12), rgba(217, 119, 6, 0.04));
+  border: 1.5px solid var(--border);
+  border-radius: 24px;
+  padding: 40px;
+  margin-top: 40px;
+  position: relative;
+  overflow: hidden;
+}
+
+.summary-box::before {
+  content: '✦';
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  color: var(--accent);
+  font-size: 1.5rem;
+  opacity: 0.6;
+  animation: spin 10s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.summary-box p {
+  color: var(--text-primary);
+  font-size: 1.08rem;
+  line-height: 2.3;
+  text-align: justify;
+  font-weight: 500;
+}
+
+/* المكتبة */
+.library-card {
+  background: linear-gradient(135deg, var(--accent), var(--accent-light));
+  border-radius: 24px;
+  padding: 40px;
+  text-align: center;
+  margin-top: 40px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 20px 60px var(--accent-glow);
+}
+
+.library-card::before {
+  content: '';
+  position: absolute;
+  top: -50%; left: -50%;
+  width: 200%; height: 200%;
+  background: conic-gradient(from 0deg, transparent, rgba(255,255,255,0.18), transparent);
+  animation: rotate 8s linear infinite;
+}
+
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.library-card h3 {
+  color: #0a0e1a;
+  font-size: 1.6rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+  position: relative;
+  z-index: 1;
+}
+
+.library-card p {
+  color: #1a1e2a;
+  font-weight: 700;
+  font-size: 1.02rem;
+  position: relative;
+  z-index: 1;
+}
+
+/* زر واتساب للمكتبة */
+.whatsapp-number {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 22px;
+  padding: 15px 38px;
+  background: #0a0e1a;
+  color: var(--accent-light);
+  border-radius: 50px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-decoration: none;
+  position: relative;
+  z-index: 1;
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  direction: ltr;
+  border: 2px solid rgba(255,255,255,0.15);
+}
+
+.whatsapp-number .wa-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #25D366;
+  color: #fff;
+  flex-shrink: 0;
+  box-shadow: 0 0 18px rgba(37, 211, 102, 0.55);
+  transition: all 0.35s ease;
+}
+
+.whatsapp-number .wa-icon svg { width: 20px; height: 20px; }
+
+.whatsapp-number:hover {
+  transform: scale(1.06);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.45);
+  color: #fff;
+  background: #128C7E;
+}
+
+.whatsapp-number:hover .wa-icon {
+  background: #fff;
+  color: #25D366;
+  transform: rotate(8deg) scale(1.08);
+}
+
+/* ===== التواصل والدعم ===== */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.contact-card {
+  background: var(--bg-card);
+  border: 1.5px solid var(--border);
+  border-radius: 20px;
+  padding: 30px 20px;
+  text-align: center;
+  backdrop-filter: blur(20px);
+  transition: all 0.4s ease;
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.contact-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent);
+  box-shadow: 0 15px 40px rgba(217, 119, 6, 0.2);
+}
+
+.contact-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background: rgba(217, 119, 6, 0.14);
+  color: var(--accent-light);
+  margin-bottom: 14px;
+  transition: all 0.4s ease;
+}
+
+.contact-card:hover .contact-icon {
+  background: var(--accent);
+  color: #0a0e1a;
+  transform: scale(1.1) rotate(5deg);
+  box-shadow: 0 0 25px var(--accent-glow);
+}
+
+.contact-icon svg { width: 28px; height: 28px; }
+
+.contact-card h4 {
+  color: var(--accent-light);
+  margin-bottom: 6px;
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+.contact-card p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  font-weight: 500;
+  word-break: break-word;
+  direction: ltr;
+}
+
+/* الدعم */
+.support-box {
+  background: var(--bg-card);
+  border: 1.5px solid var(--border);
+  border-radius: 24px;
+  padding: 40px;
+  text-align: center;
+  backdrop-filter: blur(20px);
+  margin-top: 40px;
+}
+
+.support-box h3 {
+  color: var(--accent-light);
+  font-size: 1.6rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.support-box > p {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+
+.support-note {
+  margin-top: 20px;
+  padding: 16px 24px;
+  background: rgba(217, 119, 6, 0.1);
+  border: 1.5px dashed var(--border);
+  border-radius: 14px;
+  color: var(--accent-light);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+/* ===== قسم اتصالات كاش ===== */
+.cash-section {
+  margin-top: 36px;
+  padding-top: 32px;
+  border-top: 1.5px dashed var(--border);
+}
+
+.cash-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.cash-logo {
+  font-size: 2rem;
+  display: inline-block;
+  margin-bottom: 8px;
+  filter: drop-shadow(0 0 12px var(--accent-glow));
+}
+
+.cash-header h4 {
+  color: var(--accent-light);
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.cash-header p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.cash-numbers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.cash-number {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 20px;
+  background: linear-gradient(135deg, rgba(217, 119, 6, 0.14), rgba(217, 119, 6, 0.05));
+  border: 1.5px solid var(--border);
+  border-radius: 16px;
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  user-select: none;
+}
+
+.cash-number::before {
+  content: '';
+  position: absolute;
+  top: 0; right: 0;
+  width: 3px;
+  height: 100%;
+  background: var(--accent);
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform 0.4s ease;
+}
+
+.cash-number:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+  box-shadow: 0 15px 40px rgba(217, 119, 6, 0.25);
+  background: linear-gradient(135deg, rgba(217, 119, 6, 0.2), rgba(217, 119, 6, 0.08));
+}
+
+.cash-number:hover::before {
+  transform: scaleY(1);
+}
+
+.cash-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--accent);
+  color: #0a0e1a;
+  flex-shrink: 0;
+  transition: all 0.4s ease;
+}
+
+.cash-icon svg { width: 22px; height: 22px; }
+
+.cash-number:hover .cash-icon {
+  transform: scale(1.1) rotate(-5deg);
+  box-shadow: 0 0 20px var(--accent-glow);
+}
+
+.cash-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+}
+
+.cash-label {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.cash-value {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--accent-light);
+  letter-spacing: 1px;
+  font-family: 'Cairo', monospace;
+}
+
+.cash-copy {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  padding: 7px 14px;
+  border-radius: 20px;
+  background: rgba(217, 119, 6, 0.12);
+  border: 1.5px solid var(--border);
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  font-weight: 700;
+}
+
+.cash-number:hover .cash-copy {
+  background: var(--accent);
+  color: #0a0e1a;
+  border-color: var(--accent);
+}
+
+.cash-number.copied {
+  border-color: #22c55e;
+  box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.3), 0 15px 40px rgba(34, 197, 94, 0.2);
+  background: linear-gradient(135deg, rgba(34, 197, 94, 0.15), rgba(34, 197, 94, 0.05));
+  animation: copyPulse 0.4s ease;
+}
+
+.cash-number.copied .cash-copy {
+  background: #22c55e;
+  color: #fff;
+  border-color: #22c55e;
+}
+
+.cash-number.copied .cash-icon {
+  background: #22c55e;
+  box-shadow: 0 0 20px rgba(34, 197, 94, 0.5);
+}
+
+@keyframes copyPulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+  100% { transform: scale(1); }
+}
+
+/* إشعار منبثق */
+.copy-toast {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%) translateY(100px);
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: #fff;
+  padding: 14px 28px;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  box-shadow: 0 10px 40px rgba(34, 197, 94, 0.4);
+  z-index: 9999;
+  opacity: 0;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  pointer-events: none;
+}
+
+.copy-toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+.copy-toast svg { width: 20px; height: 20px; }
+
+/* ===== زر العودة للأعلى ===== */
+.back-to-top {
+  position: fixed;
+  bottom: 30px;
+  left: 30px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), var(--accent-light));
+  color: #0a0e1a;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 30px var(--accent-glow);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px) scale(0.8);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 9998;
+}
+
+.back-to-top.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+}
+
+.back-to-top:hover {
+  transform: translateY(-4px) scale(1.1);
+  box-shadow: 0 12px 40px var(--accent-glow);
+}
+
+.back-to-top:active {
+  transform: translateY(-2px) scale(1.05);
+}
+
+.back-to-top svg {
+  width: 22px;
+  height: 22px;
+  transition: transform 0.3s ease;
+}
+
+.back-to-top:hover svg {
+  transform: translateY(-2px);
+}
+
+/* ===== الفوتر المضغوط ===== */
+footer {
+  text-align: center;
+  padding: 30px 20px 24px;
+  border-top: 1.5px solid var(--border);
+  margin-top: 40px;
+  position: relative;
+}
+
+.footer-brand {
+  font-family: 'Amiri', serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+.footer-text {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* إخفاء شريط التمرير نهائياً */
+html, body {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* ===== استجابة الجوال ===== */
+@media (max-width: 768px) {
+  section { padding: 60px 0; }
+  .bio-card, .summary-box, .library-card, .support-box { padding: 28px 20px; }
+  .works-grid { grid-template-columns: 1fr; }
+  .books-list { grid-template-columns: 1fr; }
+  .contact-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .hero-avatar { width: 130px; height: 130px; }
+  .contact-card { padding: 22px 12px; }
+  .contact-icon { width: 48px; height: 48px; }
+  .contact-icon svg { width: 24px; height: 24px; }
+  .quick-nav { gap: 8px; }
+  .quick-btn { padding: 9px 18px; font-size: 0.85rem; }
+  .back-to-top { bottom: 20px; left: 20px; width: 44px; height: 44px; }
+  footer { padding: 24px 16px 20px; margin-top: 30px; }
+  .footer-brand { font-size: 1.15rem; }
+  .cash-number { flex-direction: column; text-align: center; }
+  .cash-info { align-items: center; }
+  .whatsapp-number { padding: 13px 28px; font-size: 1.1rem; }
+  .whatsapp-number .wa-icon { width: 30px; height: 30px; }
+  .whatsapp-number .wa-icon svg { width: 17px; height: 17px; }
+}
+
+@media (max-width: 480px) {
+  .quick-btn { padding: 8px 14px; font-size: 0.78rem; }
+  .quick-btn svg { width: 14px; height: 14px; }
+  .whatsapp-number { padding: 12px 22px; font-size: 1rem; gap: 9px; }
+}
+</style>
+</head>
+<body>
+
+<div class="stars" id="stars"></div>
+
+<!-- ===== قسم البطل ===== -->
+<header class="hero">
+  <div class="hero-avatar">
+    <img src="https://i.ibb.co/cSCXv22B/mo3az.png" alt="معاذ عليان">
+  </div>
+  <span class="hero-badge">✦ باحث ومحاور وإعلامي ✦</span>
+  <h1 class="hero-title">✦ مــعــاذ عــلــيــان ✦</h1>
+  <p class="hero-subtitle">باحث في مقارنة الأديان، ومحاور وإعلامي</p>
+  <p class="hero-desc">مهتم بالحوار الإسلامي المسيحي والرد على الشبهات المثارة حول الإسلام</p>
+  
+  <!-- أزرار التنقل السريع -->
+  <div class="quick-nav">
+    <a href="#about" class="quick-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+      من هو معاذ
+    </a>
+    <a href="#works" class="quick-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+      الأعمال
+    </a>
+    <a href="#books" class="quick-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      المؤلفات
+    </a>
+    <a href="#contact" class="quick-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      التواصل
+    </a>
+    <a href="#support" class="quick-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      الدعم
+    </a>
+  </div>
+  
+  <div class="scroll-indicator">↓</div>
+</header>
+
+<!-- ===== من هو معاذ عليان ===== -->
+<section id="about">
+  <div class="container">
+    <h2 class="section-title reveal">من هو معاذ عليان</h2>
+    <p class="section-subtitle reveal">نبذة مختصرة</p>
+    
+    <div class="bio-card reveal">
+      <h3>📖 نبذة مختصرة</h3>
+      <p>
+        معاذ عليان باحث وكاتب وإعلامي مصري، يهتم بمجال مقارنة الأديان والحوار الإسلامي المسيحي، والرد على الشبهات المثارة حول الإسلام، ودراسة العقائد والنصوص الدينية، ولا سيما الكتاب المقدس بعهديه القديم والجديد. بدأ اهتمامه بمجال مقارنة الأديان عام 2004، واتجه إلى تقديم محتوى بحثي وحواري يناقش القضايا العقدية والتاريخية والنصية المتعلقة بالمسيحية والإسلام. ويعتمد في نشاطه الإعلامي على الحوارات المباشرة والمناقشات مع المحاورين المسيحيين، إلى جانب عرض الأبحاث والمواد العلمية عبر المنصات الرقمية. وقد امتد نشاطه من العمل الدعوي والبحثي إلى تقديم البرامج التلفزيونية، ثم إنشاء قناته الخاصة على يوتيوب، التي أصبحت من أبرز المنصات التي يقدم من خلالها محتواه في مجال مقارنة الأديان.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== بعض الأعمال ===== -->
+<section id="works">
+  <div class="container">
+    <h2 class="section-title reveal">بعض الأعمال</h2>
+    <p class="section-subtitle reveal">مسيرة علمية وإعلامية حافلة</p>
+    
+    <div class="works-grid">
+      <div class="work-card reveal">
+        <span class="work-icon">🔬</span>
+        <h4>العمل في مجال مقارنة الأديان</h4>
+        <p>بدأ نشاطه في هذا المجال عام 2004، واهتم بدراسة العقائد المسيحية، وتاريخ النصوص الكتابية، وأقوال آباء الكنيسة، ومناقشة القضايا الخلافية بين الإسلام والمسيحية.</p>
+      </div>
+
+      <div class="work-card reveal">
+        <span class="work-icon">📺</span>
+        <h4>قناة المُخلَّص على يوتيوب</h4>
+        <p>شارك في تأسيس قناة «المُخلَّص» عام 2009، وهي قناة اهتمت بالرد على الشبهات ومناقشة القضايا المتعلقة بمقارنة الأديان.</p>
+      </div>
+
+      <div class="work-card reveal">
+        <span class="work-icon">🎙️</span>
+        <h4>برنامج قرار إزالة</h4>
+        <p>قدم برنامج «قرار إزالة» على قناة صفا الفضائية خلال الفترة من 2014 إلى 2021، وناقش من خلاله عدداً من القضايا الفكرية والدينية، ورد على بعض الشبهات المثارة حول الإسلام.</p>
+      </div>
+
+      <div class="work-card reveal">
+        <span class="work-icon">🎬</span>
+        <h4>برامج إعلامية أخرى</h4>
+        <p>قدم برنامجي «مجرم حرب» و«نقطة تفتيش»، ضمن نشاطه الإعلامي في مناقشة القضايا الفكرية والرد على الشبهات.</p>
+      </div>
+
+      <div class="work-card reveal">
+        <span class="work-icon">▶️</span>
+        <h4>قناته الخاصة على يوتيوب</h4>
+        <p>أطلق قناته الشخصية في أبريل 2020، ويقدم من خلالها الحوارات المفتوحة مع المسيحيين، والمناقشات العقدية، والردود البحثية، والمقاطع التوعوية المتعلقة بمقارنة الأديان.</p>
+      </div>
+
+      <div class="work-card reveal">
+        <span class="work-icon">✍️</span>
+        <h4>النشاط البحثي والإنتاج العلمي</h4>
+        <p>شارك في إعداد ونشر كتب وأبحاث ومقالات تتناول العقائد المسيحية، وتاريخ الكتاب المقدس، وشخصية المسيح عليه السلام، والرد على الاعتراضات الموجهة إلى الإسلام.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== المؤلفات ===== -->
+<section id="books">
+  <div class="container">
+    <h2 class="section-title reveal">المؤلفات</h2>
+    <p class="section-subtitle reveal">إصدارات علمية وبحثية متنوعة</p>
+    
+    <div class="books-list">
+      <div class="book-item reveal"><span>عبادة مريم في المسيحية والظهورات المريمية بالاشتراك مع محمود عليان</span></div>
+      <div class="book-item reveal"><span>مقدمات في حوار النصرانيات</span></div>
+      <div class="book-item reveal"><span>من كتب التوراة؟ بالاشتراك مع محمود عليان</span></div>
+      <div class="book-item reveal"><span>المجهول في حياة البتول بالاشتراك مع محمود عليان</span></div>
+      <div class="book-item reveal"><span>البيان: شبهات وردود</span></div>
+      <div class="book-item reveal"><span>صفات الإله والأنبياء في كتب اليهود والنصارى</span></div>
+      <div class="book-item reveal"><span>معجزات المسيح ومحمد عليهما السلام</span></div>
+      <div class="book-item reveal"><span>قرار إزالة في الرد على إسلام بحيري</span></div>
+      <div class="book-item reveal"><span>الرد على المشككين حول دين رب العالمين</span></div>
+      <div class="book-item reveal"><span>لماذا رسول الإسلام أشرف الخلق؟</span></div>
+      <div class="book-item reveal"><span>عايز أتعلم مقارنة الأديان</span></div>
+      <div class="book-item reveal"><span>مختصر الرحيق المختوم</span></div>
+      <div class="book-item reveal"><span>غزوات الإسلام تتحدى البهتان</span></div>
+      <div class="book-item reveal"><span>معجزات سيد المرسلين تتحدى المشككين</span></div>
+    </div>
+
+    <div class="summary-box reveal">
+      <p>
+        وتتناول هذه المؤلفات موضوعات متنوعة، من أبرزها نقد العقائد المسيحية، ودراسة النصوص الكتابية، والبحث في تاريخ تدوين أسفار الكتاب المقدس، ومناقشة الشبهات الفكرية والعقدية، وإبراز أوجه المقارنة بين الإسلام والمسيحية. خلاصة: يُعد معاذ عليان من الأسماء النشطة في مجال الحوار الإسلامي المسيحي ومقارنة الأديان على المنصات الرقمية، حيث يجمع نشاطه بين البحث والتأليف والعمل الإعلامي والحوارات المباشرة، مع اهتمام خاص بمناقشة العقائد المسيحية والنصوص الكتابية والرد على الشبهات المتعلقة بالإسلام.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== مكتبة الهداية ===== -->
+<section>
+  <div class="container">
+    <h2 class="section-title reveal">مكتبة الهداية</h2>
+    <div class="library-card reveal">
+      <h3>📚 مكتبة الهداية</h3>
+      <p>للحصول على نسخ مطبوعة من كتب معاذ عليان، تواصل عبر واتساب</p>
+      <a href="https://wa.me/201102543314" target="_blank" rel="noopener" class="whatsapp-number">
+        <span class="wa-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        </span>
+        201102543314
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== روابط المتابعة ===== -->
+<section id="contact">
+  <div class="container">
+    <h2 class="section-title reveal">تابعني</h2>
+    <p class="section-subtitle reveal">يسعدني تواصلك</p>
+    
+    <div class="contact-grid">
+      <a href="https://www.facebook.com/MoazElian2" target="_blank" rel="noopener" class="contact-card reveal">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </span>
+        <h4>فيسبوك</h4>
+        <p>الصفحة الشخصية</p>
+      </a>
+
+   <a href="https://www.facebook.com/profile.php?id=61583770058742" target="_blank" rel="noopener" class="contact-card reveal">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3l-.5 3H13v6.8c4.56-.93 8-4.96 8-9.8 0-5.52-4.48-10-10-10z"/></svg>
+        </span>
+        <h4>صفحة فيسبوك</h4>
+        <p>الصفحة الرسمية</p>
+      </a>
+
+      <a href="https://x.com/mo3az3lian" target="_blank" rel="noopener" class="contact-card reveal">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.733 16h4.267l-11.733-16z"/><path d="M4 20l6.768-6.768m2.46-2.46l6.772-6.772"/></svg>
+        </span>
+        <h4>X (تويتر)</h4>
+        <p>@mo3az3lian</p>
+      </a>
+
+      <a href="https://www.instagram.com/mo3az3lian" target="_blank" rel="noopener" class="contact-card reveal">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <h4>إنستغرام</h4>
+        <p>@mo3az3lian</p>
+      </a>
+
+      <a href="https://t.me/moazvideos" target="_blank" rel="noopener" class="contact-card reveal">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+        </span>
+        <h4>تليجرام</h4>
+        <p>فديوهات معاذ عليان</p>
+      </a>
+
+      <a href="https://t.me/Motele7" target="_blank" rel="noopener" class="contact-card reveal">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+        </span>
+        <h4>تليجرام</h4>
+        <p>تواصل شخصي</p>
+      </a>
+
+      <a href="https://wa.me/201152060900" target="_blank" rel="noopener" class="contact-card reveal">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        </span>
+        <h4>واتساب</h4>
+        <p>@mo3az3lian</p>
+      </a>
+
+      <a href="https://www.tiktok.com/@mo3az3lian" target="_blank" rel="noopener" class="contact-card reveal">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+        </span>
+        <h4>تيك توك</h4>
+        <p>@mo3az3lian</p>
+      </a>
+
+      <a href="https://www.youtube.com/channel/UCZgb3h-QHvK8abuJzs73vag" target="_blank" rel="noopener" class="contact-card reveal">
+        <span class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <h4>يوتيوب</h4>
+        <p>القناة الرسمية</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== دعم القناة ===== -->
+<section id="support">
+  <div class="container">
+    <h2 class="section-title reveal">لدعم القناة والمحتوى</h2>
+    <p class="section-subtitle reveal">شكرًا لدعمك</p>
+    
+    <div class="support-box reveal">
+      <h3>🧡 ادعم استمرار المحتوى 🧡</h3>
+      <p>دعمكم المستمر هو ما يضمن استمرار المحتوى الهادف</p>
+
+      <div class="support-note">
+        <p>ملحوظة: للتحويل لصندوق المسلمين الجدد يجب كتابة كلمة «للصندوق» في الوصف</p>
+      </div>
+
+      <!-- وسائل الدعم الإلكترونية -->
+      <div class="contact-grid" style="margin-top: 32px;">
+        <a href="https://www.paypal.com/paypalme/moazalian" target="_blank" rel="noopener" class="contact-card">
+          <span class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11l3-9h4a4 4 0 0 1 4 4c0 2.5-2 4-4 4h-2l-1 5H7z"/><path d="M10 15l-1 5h4a4 4 0 0 0 4-4c0-1.5-.5-2.5-1.5-3"/></svg>
+          </span>
+          <h4>باي بال</h4>
+          <p>paypal.me/moazalian</p>
+        </a>
+
+        <a href="https://www.patreon.com/moazalian" target="_blank" rel="noopener" class="contact-card">
+          <span class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 0 0-10 10c0 5.52 4.48 10 10 10s10-4.48 10-10A10 10 0 0 0 12 2z"/><path d="M12 8v8M8 12h8"/></svg>
+          </span>
+          <h4>باتريون</h4>
+          <p>patreon.com/moazalian</p>
+        </a>
+
+        <a href="https://www.youtube.com/c/moazalian/join" target="_blank" rel="noopener" class="contact-card">
+          <span class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="currentColor" stroke="none"/></svg>
+          </span>
+          <h4>عضوية القناة</h4>
+          <p>انتساب يوتيوب</p>
+        </a>
+      </div>
+
+      <!-- قسم اتصالات كاش -->
+      <div class="cash-section">
+        <div class="cash-header">
+          <span class="cash-logo">📱</span>
+          <h4>اتصالات كاش</h4>
+          <p>للتحويل المباشر عبر المحفظة الإلكترونية</p>
+        </div>
+
+        <div class="cash-numbers">
+          <div class="cash-number" onclick="copyCash(this, '01152060900')">
+            <span class="cash-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+            </span>
+            <div class="cash-info">
+              <span class="cash-label">الرقم الأول</span>
+              <span class="cash-value" dir="ltr">01152060900</span>
+            </div>
+            <span class="cash-copy">اضغط لنسخ</span>
+          </div>
+
+          <div class="cash-number" onclick="copyCash(this, '01107757954')">
+            <span class="cash-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+            </span>
+            <div class="cash-info">
+              <span class="cash-label">الرقم الثاني</span>
+              <span class="cash-value" dir="ltr">01107757954</span>
+            </div>
+            <span class="cash-copy">اضغط لنسخ</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== زر العودة للأعلى ===== -->
+<button class="back-to-top" id="backToTop" aria-label="العودة للأعلى">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="18 15 12 9 6 15"/>
+  </svg>
+</button>
+
+<!-- ===== التذييل المضغوط ===== -->
+<footer>
+  <div class="footer-brand">معاذ عليان | mo3az3lian</div>
+</footer>
+
+<script>
+// توليد النجوم
+const starsContainer = document.getElementById('stars');
+for (let i = 0; i < 60; i++) {
+  const star = document.createElement('div');
+  star.className = 'star';
+  const size = Math.random() * 2.5 + 1;
+  star.style.width = size + 'px';
+  star.style.height = size + 'px';
+  star.style.left = Math.random() * 100 + '%';
+  star.style.top = Math.random() * 100 + '%';
+  star.style.animationDelay = Math.random() * 3 + 's';
+  star.style.animationDuration = (Math.random() * 2 + 2) + 's';
+  starsContainer.appendChild(star);
+}
+
+// تأثير الظهور عند التمرير
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, index) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => {
+        entry.target.classList.add('visible');
+      }, index * 80);
+    }
+  });
+}, {
+  threshold: 0.1,
+  rootMargin: '0px 0px -50px 0px'
+});
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// تأثير Parallax خفيف على العنوان
+window.addEventListener('scroll', () => {
+  const scrolled = window.pageYOffset;
+  const heroTitle = document.querySelector('.hero-title');
+  const heroAvatar = document.querySelector('.hero-avatar');
+  if (heroTitle && scrolled < window.innerHeight) {
+    heroTitle.style.transform = `translateY(${scrolled * 0.3}px)`;
+    heroTitle.style.opacity = 1 - scrolled / window.innerHeight;
+  }
+  if (heroAvatar && scrolled < window.innerHeight) {
+    heroAvatar.style.opacity = 1 - scrolled / (window.innerHeight * 0.8);
+  }
+});
+
+// زر العودة للأعلى
+const backToTop = document.getElementById('backToTop');
+window.addEventListener('scroll', () => {
+  if (window.pageYOffset > 400) {
+    backToTop.classList.add('show');
+  } else {
+    backToTop.classList.remove('show');
+  }
+});
+
+backToTop.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+// نسخ رقم الكاش
+function copyCash(el, number) {
+  const copyText = () => {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(number);
+    }
+    return new Promise((resolve, reject) => {
+      const textArea = document.createElement('textarea');
+      textArea.value = number;
+      textArea.style.position = 'fixed';
+      textArea.style.opacity = '0';
+      textArea.style.left = '-9999px';
+      document.body.appendChild(textArea);
+      textArea.focus();
+      textArea.select();
+      try {
+        document.execCommand('copy');
+        resolve();
+      } catch (err) {
+        reject(err);
+      }
+      document.body.removeChild(textArea);
+    });
+  };
+
+  copyText().then(() => {
+    el.classList.add('copied');
+    const copyBtn = el.querySelector('.cash-copy');
+    const originalText = copyBtn.textContent;
+    copyBtn.textContent = '✓ تم النسخ';
+    showToast(`تم نسخ الرقم: ${number}`);
+    setTimeout(() => {
+      el.classList.remove('copied');
+      copyBtn.textContent = originalText;
+    }, 2000);
+  }).catch(() => {
+    showToast('تعذر النسخ، يرجى النسخ يدوياً');
+  });
+}
+
+// إشعار منبثق
+function showToast(message) {
+  const oldToast = document.querySelector('.copy-toast');
+  if (oldToast) oldToast.remove();
+
+  const toast = document.createElement('div');
+  toast.className = 'copy-toast';
+  toast.innerHTML = `
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="20 6 9 17 4 12"/>
+    </svg>
+    <span>${message}</span>
+  `;
+  document.body.appendChild(toast);
+
+  requestAnimationFrame(() => {
+    toast.classList.add('show');
+  });
+
+  setTimeout(() => {
+    toast.classList.remove('show');
+    setTimeout(() => toast.remove(), 400);
+  }, 2500);
+}
+</script>
+
+</body>
+</html>
